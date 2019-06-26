@@ -14,3 +14,6 @@
 - 初步结论：继续努力找大牛，读几篇关键的论文：引用最高，最新发表，最感兴趣的论文。
 
 ## 会议录屏及录音文件可参考[链接](https://nbccadminedupl-my.sharepoint.com/:f:/g/personal/shawnmiao_x2_tn/EqTg2zTDCi5BoqCtuQFRA5wBRYdPghR_JYtZ5NWwlSrpTQ?e=qC531y)
+
+# ChangeLog
+- shawn 创建
